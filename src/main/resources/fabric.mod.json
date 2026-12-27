@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ima",
+  "version": "1.0.0",
+  "name": "Ima",
+  "description": "Ima que puxa drops na mao secundaria",
+  "icon": "assets/ima/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ima.ImaMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
